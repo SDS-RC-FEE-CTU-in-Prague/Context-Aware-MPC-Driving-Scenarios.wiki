@@ -17,16 +17,6 @@ Hidden Markov Model Parameters:
 
 Forecast over the MPC horizon: $\pi_{k+m|k} = \pi_{k|k}\,\Psi^{m\,\Delta t}$
 
-### Emission matrix Λ (`EMISSION`)
-
-$\Lambda_{ij} = P(\text{SVM says } j \mid \text{true context } i)$ — set in `config.py` (overrides the identified matrix).
-
-| true \ SVM label | Eco | Normal | Aggressive |
-|---|---|---|---|
-| **Eco** | 0.80 | 0.19 | 0.01 |
-| **Normal** | 0.15 | 0.72 | 0.13 |
-| **Aggressive** | 0.13 | 0.12 | 0.75 |
-
 ### Transition matrix Ψ (`TRANSITION`, Δt = 1 s)
 
 $\Psi_{ij} = P(\text{context } j \text{ at } k+1 \mid \text{context } i \text{ at } k)$ — set in `config.py` (overrides the identified matrix).
